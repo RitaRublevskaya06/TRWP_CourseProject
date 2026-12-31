@@ -1,0 +1,31 @@
+{
+  "name": "recipe-planner-backend",
+  "version": "1.0.0",
+  "description": "API подбора рецептов и планирования питания",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
+    "test": "jest"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "mssql": "^12.3.1",
+    "multer": "^2.1.1",
+    "sharp": "^0.35.6",
+    "tedious": "^19.2.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}

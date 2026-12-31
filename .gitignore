@@ -1,0 +1,33 @@
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Temporary / backup
+_tmp_bak/
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.cache/
+
+# Storage / uploads (если это runtime-данные)
+storage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+*.env
